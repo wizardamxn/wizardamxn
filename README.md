@@ -41,7 +41,7 @@ When I'm not shipping: Push-Pull-Legs, Valorant, bing-chilling.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,go,nextjs,react,nodejs,express,mongodb,postgres,redis,aws,docker,tailwind,prisma,supabase,firebase,git&perline=8&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,nodejs,express,mongodb,postgres,redis,aws,docker,tailwind,prisma,supabase,firebase,git&perline=8&theme=dark" />
 
 </div>
 
@@ -51,9 +51,9 @@ When I'm not shipping: Push-Pull-Legs, Valorant, bing-chilling.
 
 **[Warden](https://github.com/wizardamxn/warden)** — *building now*
 
-Paste any YouTube lecture, get revision notes that follow the video as it plays, then flashcards and an OMR-style quiz built from the same lecture. Gemini writes each part; Go checks every answer and saves step by step, so a crash never pays for the same work twice.
+Paste any YouTube lecture, get revision notes that follow the video as it plays, then flashcards and an OMR-style quiz built from the same lecture. Gemini writes each part; a NestJS worker checks every answer and saves step by step, so a crash never pays for the same work twice.
 
-`Go` `Next.js` `PostgreSQL` `Gemini` `YouTube IFrame API`
+`NestJS` `Next.js` `PostgreSQL` `Gemini` `YouTube IFrame API`
 
 <br />
 
